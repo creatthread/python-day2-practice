@@ -1,0 +1,2 @@
+FastAPI is simple
+RAG is practical
